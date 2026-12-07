@@ -21,7 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Plumber","name":"LOC FUITE EAU","url":"https://locfuiteeau.fr/","image":"https://locfuiteeau.fr/img/technicien.webp","description":"Recherche et localisation non destructives de fuites d'eau","telephone":"+33670150904","email":"locfuite.eau@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lormont","postalCode":"33310","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Bordeaux"},{"@type":"City","name":"Lormont"},{"@type":"City","name":"Cenon"},{"@type":"City","name":"Floirac"},{"@type":"City","name":"Bassens"},{"@type":"City","name":"Carbon-Blanc"},{"@type":"AdministrativeArea","name":"Gironde"}],"openingHours":"Mo-Sa 08:00-18:00","makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"Recherche de fuite d'eau non destructive"},"price":"380","priceCurrency":"EUR"}}
+{"@context":"https://schema.org","@type":"Plumber","@id":"https://locfuiteeau.fr/#entreprise","name":"LOC FUITE EAU","url":"https://locfuiteeau.fr/","image":"https://locfuiteeau.fr/img/technicien.webp","description":"Recherche et localisation non destructives de fuites d'eau","telephone":"+33670150904","email":"locfuite.eau@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lormont","postalCode":"33310","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Bordeaux"},{"@type":"City","name":"Lormont"},{"@type":"City","name":"Cenon"},{"@type":"City","name":"Floirac"},{"@type":"City","name":"Bassens"},{"@type":"City","name":"Carbon-Blanc"},{"@type":"City","name":"Artigues-près-Bordeaux"},{"@type":"City","name":"Mérignac"},{"@type":"City","name":"Pessac"},{"@type":"City","name":"Talence"},{"@type":"City","name":"Bègles"},{"@type":"AdministrativeArea","name":"Gironde"}],"openingHours":"Mo-Sa 08:00-18:00","makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"Recherche de fuite d'eau non destructive"},"price":"380","priceCurrency":"EUR","url":"https://locfuiteeau.fr/recherche-fuite-non-destructive.html"},"hasMap":"https://www.google.com/maps/place/LOC+FUITE+EAU/@44.865298,-0.5216811,17z/data=!4m6!3m5!1s0x6ae4f571f1b55f99:0x76924126b068f9fd!8m2!3d44.865298!4d-0.5216811!16s%2Fg%2F11zx__0_sk"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"LOC FUITE EAU","url":"https://locfuiteeau.fr/"}
@@ -621,6 +621,18 @@
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     h2.pre .w > span { transform: none; }
   }
+
+  /* Liens vers les pages détaillées (services, secteurs) et pied de page en 4 colonnes */
+  .price-card .more { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--blue-3); font-size: 14px; font-weight: 600; text-decoration: none; }
+  .price-card .more .i { width: 16px; height: 16px; transition: transform .3s var(--ease); }
+  .price-card .more:hover { color: var(--white); }
+  .price-card .more:hover .i { transform: translateX(4px); }
+  .faq .ans a { color: var(--blue-3); }
+  .faq .ans p + p { margin-top: 10px; }
+  .ft { grid-template-columns: 1.3fr 1fr 1fr 1fr; }
+  .ft-t { margin: 4px 0 0; font: 700 12.5px/1.2 var(--f-display); letter-spacing: .1em; text-transform: uppercase; color: var(--text); }
+  @media (max-width: 1020px) { .ft { grid-template-columns: 1fr 1fr; } .ft > div:first-child { grid-column: 1 / -1; } }
+  @media (max-width: 420px) { .ft { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -750,24 +762,28 @@
           <h3>Recherche de fuite sans destruction</h3>
           <p>Diagnostic, détection et marquage du point de fuite au centimètre près, sans casser le carrelage, la dalle ou les murs.</p>
           <div class="amount"><small>Prix TTC</small><strong>380 €</strong><span class="ins">Souvent prise en charge par votre assurance habitation, selon votre contrat.</span></div>
+          <a class="more" href="recherche-fuite-non-destructive.html">La recherche de fuite en détail<svg class="i"><use href="#ic-arrow"/></svg></a>
         </article>
         <article class="price-card">
           <span class="ic"><svg class="i"><use href="#ic-pipe"/></svg></span>
           <h3>Canalisations et réseaux enterrés</h3>
           <p>On retrouve le tracé de vos canalisations extérieures et le point où elles fuient.</p>
           <div class="amount"><strong class="tbd">Sur devis</strong></div>
+          <a class="more" href="fuite-canalisation-enterree.html">Fuites enterrées : en savoir plus<svg class="i"><use href="#ic-arrow"/></svg></a>
         </article>
         <article class="price-card">
           <span class="ic"><svg class="i"><use href="#ic-cam"/></svg></span>
           <h3>Inspection par caméra</h3>
           <p>On filme l'intérieur des canalisations pour voir leur état, sans rien démonter.</p>
           <div class="amount"><strong class="tbd">Sur devis</strong></div>
+          <a class="more" href="inspection-camera-canalisation.html">L'inspection caméra en détail<svg class="i"><use href="#ic-arrow"/></svg></a>
         </article>
         <article class="price-card">
           <span class="ic"><svg class="i"><use href="#ic-doc"/></svg></span>
           <h3>Rapport pour l'assurance</h3>
           <p>Compte rendu de l'intervention, à transmettre à votre assureur.</p>
           <div class="amount"><strong class="tbd">Sur devis</strong></div>
+          <a class="more" href="fuite-eau-assurance-facture.html">Assurance : qui paie ?<svg class="i"><use href="#ic-arrow"/></svg></a>
         </article>
       </div>
       <div class="price-foot">
@@ -1021,11 +1037,11 @@
         </div>
         <details>
           <summary>Qui paie la recherche de fuite ?<span class="pm"><svg class="i"><use href="#ic-plus"/></svg></span></summary>
-          <div class="ans"><p>Quand une fuite provoque un dégât des eaux, la recherche de fuite est souvent prise en charge par l'assurance habitation de l'occupant du logement (convention IRSI). Chaque contrat est différent : vérifiez le vôtre ou demandez à votre assureur. Après l'intervention, vous recevez un rapport à lui transmettre.</p><small>Information générale, à vérifier selon votre contrat.</small></div>
+          <div class="ans"><p>Quand une fuite provoque un dégât des eaux, la recherche de fuite est souvent prise en charge par l'assurance habitation de l'occupant du logement (convention IRSI). Chaque contrat est différent : vérifiez le vôtre ou demandez à votre assureur. Après l'intervention, vous recevez un rapport à lui transmettre.</p><p><a href="fuite-eau-assurance-facture.html">Assurance, IRSI et facture d'eau : le guide</a></p><small>Information générale, à vérifier selon votre contrat.</small></div>
         </details>
         <details>
           <summary>Ma facture d'eau a explosé, que faire ?<span class="pm"><svg class="i"><use href="#ic-plus"/></svg></span></summary>
-          <div class="ans"><p>Si une fuite sur une canalisation située après le compteur fait plus que doubler votre consommation habituelle, la loi (dite « Warsmann ») permet de demander à votre service des eaux de plafonner la facture d'un logement. Il faut lui fournir, dans le mois, l'attestation d'une entreprise de plomberie indiquant que la fuite a été réparée, ainsi que la date et l'endroit de la réparation.</p><small>Cela ne concerne pas les fuites d'appareils ménagers, d'équipements sanitaires ou de chauffage.</small></div>
+          <div class="ans"><p>Si une fuite sur une canalisation située après le compteur fait plus que doubler votre consommation habituelle, la loi (dite « Warsmann ») permet de demander à votre service des eaux de plafonner la facture d'un logement. Il faut lui fournir, dans le mois, l'attestation d'une entreprise de plomberie indiquant que la fuite a été réparée, ainsi que la date et l'endroit de la réparation.</p><p><a href="fuite-eau-assurance-facture.html#facture">Les conditions en détail</a></p><small>Cela ne concerne pas les fuites d'appareils ménagers, d'équipements sanitaires ou de chauffage.</small></div>
         </details>
         <details>
           <summary>Faut-il casser pour trouver la fuite ?<span class="pm"><svg class="i"><use href="#ic-plus"/></svg></span></summary>
@@ -1037,7 +1053,7 @@
         </details>
         <details>
           <summary>Où et quand intervenez-vous ?<span class="pm"><svg class="i"><use href="#ic-plus"/></svg></span></summary>
-          <div class="ans"><p>Basés à Lormont, nous intervenons à Bordeaux et dans toute la métropole (Cenon, Floirac, Bassens, Carbon-Blanc, Artigues-près-Bordeaux, Mérignac, Pessac, Talence, Bègles…), et partout en Gironde, du lundi au samedi de 8h à 18h.</p></div>
+          <div class="ans"><p>Basés à <a href="recherche-fuite-lormont.html">Lormont</a>, nous intervenons à <a href="recherche-fuite-bordeaux.html">Bordeaux</a> et dans toute la métropole (Cenon, Floirac, Bassens, Carbon-Blanc, Artigues-près-Bordeaux, Mérignac, Pessac, Talence, Bègles…), et partout en Gironde, du lundi au samedi de 8h à 18h.</p></div>
         </details>
       </div>
     </div>
@@ -1098,12 +1114,9 @@
       <a class="brand" href="#top"><svg><use href="#logo"/></svg><span>LOC <b>FUITE</b> EAU</span></a>
       <p>Recherche et localisation non destructives de fuites d'eau.<br>Détecter · Localiser · Accompagner</p>
     </div>
-    <div>
-      <p><a href="tel:+33670150904">06 70 15 09 04</a><br><a href="mailto:locfuite.eau@gmail.com">locfuite.eau@gmail.com</a><br>Lormont (33310) · Gironde</p>
-    </div>
-    <div>
-      <p>SIREN 920 101 011<br><a href="mentions-legales.html">Mentions légales</a><br>© 2026 LOC FUITE EAU</p>
-    </div>
+    <div><p class="ft-t">Services</p><p><a href="recherche-fuite-non-destructive.html">Recherche de fuite non destructive</a><br><a href="fuite-canalisation-enterree.html">Fuite sur canalisation enterrée</a><br><a href="inspection-camera-canalisation.html">Inspection par caméra</a><br><a href="fuite-eau-assurance-facture.html">Assurance et facture d'eau</a></p></div>
+    <div><p class="ft-t">Secteurs</p><p><a href="recherche-fuite-bordeaux.html">Recherche de fuite à Bordeaux</a><br><a href="recherche-fuite-lormont.html">Lormont et rive droite</a><br>Toute la Gironde</p></div>
+    <div><p class="ft-t">Contact</p><p><a href="tel:+33670150904">06 70 15 09 04</a><br><a href="mailto:locfuite.eau@gmail.com">locfuite.eau@gmail.com</a><br>Lormont (33310) · Gironde<br>SIREN 920 101 011<br><a href="mentions-legales.html">Mentions légales</a><br>© 2026 LOC FUITE EAU</p></div>
     <p class="demo">Site réalisé par Lawrence.</p>
   </div>
 </footer>
